@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>For Saraswathi 💙</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Quiz Modal -->
+    <div id="quizBox" class="modal">
+      <div class="modal-content">
+        <h2>Before You Continue 💙</h2>
+
+        <p>Where did we first meet?</p>
+
+        <button onclick="checkAnswer('wrong')">Mall</button>
+        <button onclick="checkAnswer('right')">Bus 🚌</button>
+        <button onclick="checkAnswer('wrong')">College</button>
+        <button onclick="checkAnswer('wrong')">Beach</button>
+
+        <p id="quizMsg"></p>
+      </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="music" loop>
+      <source src="song.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Floating Hearts -->
+    <div id="hearts"></div>
+
+    <!-- Hero Section
+    <section class="hero"> -->
+    <div id="mainContent" class="locked">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1 class="fade">Saraswathi 💙</h1>
+
+        <p class="fade delay1">Your Special Day Is Coming In</p>
+
+        <div id="countdown" class="fade delay2"></div>
+
+        <button id="startBtn" class="fade delay3">Open My Heart ❤️</button>
+      </section>
+
+      <!-- Letter -->
+      <section class="glass reveal">
+        <h2>My Letter 💌</h2>
+
+        <p>
+          From that first bus meeting… to our Mahabalipuram memories… You became
+          my favorite story.
+        </p>
+
+        <p>
+          You are my peace, my strength, my smile. I’m thankful for you every
+          single day.
+        </p>
+      </section>
+
+      <!-- Memories -->
+      <section class="glass reveal">
+        <h2>Our Moments 📸</h2>
+
+        <div class="memory-card">🚌 First Meeting – Bus Ride</div>
+
+        <div class="memory-card">🌊 Mahabalipuram Trip</div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="glass reveal">
+        <h2>My Favorite You 💙</h2>
+
+        <!-- <div class="gallery">
+          <img src="Photo1.jpeg" />
+          <img src="Photo2.jpeg" />
+          <img src="Photo3.jpeg" />
+          <img src="Photo4.jpeg" />
+        </div> -->
+        <div class="gallery vertical">
+          <div class="photo-item">
+            <img src="Photo1.jpeg" alt="Memory 1" />
+          </div>
+
+          <div class="photo-item">
+            <img src="Photo2.jpeg" alt="Memory 2" />
+          </div>
+
+          <div class="photo-item">
+            <img src="Photo3.jpeg" alt="Memory 3" />
+          </div>
+
+          <div class="photo-item">
+            <img src="Photo4.jpeg" alt="Memory 4" />
+          </div>
+        </div>
+      </section>
+      <!-- WhatsApp Chat -->
+      <section class="glass reveal chat-section">
+        <h2>Our Chat 💬</h2>
+
+        <div class="chat-box" id="chatBox">
+          <
+
+          <div class="msg right">
+            Sudhar: Hi 😳
+            <span class="ticks">✔</span>
+          </div>
+
+          <div class="msg left">Saraswathi: Hi, Sollu</div>
+
+          <div class="msg right">
+            Sudhar: Ena panringa...
+            <span class="ticks">✔</span>
+          </div>
+
+          <div class="msg left">Saraswathi: Summa tha ....</div>
+
+          <div class="msg right">
+            Sudhar: Do you know something?
+            <span class="ticks">✔</span>
+          </div>
+
+          <div class="msg left">Saraswathi: Ennadhuuu!!!</div>
+
+          <div class="msg right">
+            Sudhar: I’m the luckiest guy… Because I have you ❤️
+            <span class="ticks">✔</span>
+          </div>
+        </div>
+
+        <button onclick="startChat()">Replay Chat ▶️</button>
+      </section>
+
+      <!-- Love List -->
+      <section class="glass reveal">
+        <h2>Why I Love You ❤️</h2>
+
+        <ul>
+          <li>Smile 😍</li>
+          <li>Caring 💖</li>
+          <li>Support 💪</li>
+          <li>Cute Anger 😜</li>
+          <li>Love 💙</li>
+        </ul>
+      </section>
+      <!-- Secret -->
+      <section class="glass reveal secret">
+        <h2>Secret Message 🔐</h2>
+
+        <p id="secretText">Click the hearts to unlock 💙💙💙</p>
+
+        <button onclick="unlockSecret()">Tap Hearts</button>
+      </section>
+
+      <!-- Final -->
+      <section class="final reveal">
+        <h1>Happy Birthday My Love 🎂</h1>
+
+        <p>Today, Tomorrow, Always — It’s You ❤️</p>
+
+        <p class="sign">— Sudhar</p>
+      </section>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
